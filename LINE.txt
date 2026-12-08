@@ -1,0 +1,4 @@
+Name: Checkout Time
+Hook: Run a haunted hotel where every guest is a monster, every room is a puzzle, and checkout is at dawn — or else.
+Core loop: Assign rooms, dodge curses, and serve midnight snacks in the first 30 seconds before the vampire in 4B complains.
+Why replay: Every night reshuffles guests, curses, and room layouts, so no two shifts — and no two disasters — ever repeat.
